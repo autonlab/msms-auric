@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "msms-auric"
+version = "1.0.0"
+description = "Reproduce AURIC, the Auton Lab Reference Corpus of In Silico Mass Spectra with Constrained Structural Proximity"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "safetensors>=0.4",
+    "numpy>=1.26,<3",
+    "pyarrow==25.0.0",
+]
+
+[project.optional-dependencies]
+screen = [
+    "cbcbox==2.935",
+    "myopic-mces==1.3.2",
+    "numpy==2.4.6",
+    "pulp==3.3.2",
+    "rdkit==2026.3.3",
+    "scipy>=1.17,<2",
+]
+
+[project.scripts]
+auric = "auric.cli:main"
+
+[project.urls]
+Dataset = "https://huggingface.co/datasets/kmusieli/AURIC"
+Zenodo = "https://doi.org/10.5281/zenodo.24797608"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/auric"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

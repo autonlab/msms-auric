@@ -1,0 +1,19 @@
+[sources]
+massspecgym = "inputs/MassSpecGym1.5.tsv"
+moses = "inputs/moses.csv"
+coconut = "inputs/coconut.zip"
+dsstox = "inputs/dsstox.zip"
+hmdb = "inputs/hmdb_metabolites.zip"
+msg4m = "inputs/MassSpecGym_molecules_MCES2_disjoint_with_test_fold_4M.tsv"
+msg2p5m = "inputs/MassSpecGym1.5_pretraining_molecules_2.5M_tani070.txt"
+chembl = "inputs/chembl_37.db"
+mine = "inputs/mine.jsonl.gz"
+chebi = "inputs/chebi-254-structures.tsv.gz"
+csu = "inputs/csu_ms2_db.db"
+
+[GLACIER]
+checkpoint = "inputs/checkpoints/glacier.ckpt"
+
+[FraGNNet]
+checkpoint = "inputs/checkpoints/FraGNNet/model.safetensors"
+checkout = "inputs/fragnnet"

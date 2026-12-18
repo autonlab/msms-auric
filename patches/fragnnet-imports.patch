@@ -1,0 +1,41 @@
+--- a/src/fragnnet/model/__init__.py
++++ b/src/fragnnet/model/__init__.py
+@@ -6,5 +6,3 @@
+ from .mol_encoder import MolEncoder
+ from .neims_model import NeimsModel
+ from .precursor_model import PrecursorModel
+-from .siamese_gnn_model import SiameseGNNModel
+-from .spectrum_encoder import SpectrumEncoder
+--- a/src/fragnnet/pl_model/__init__.py
++++ b/src/fragnnet/pl_model/__init__.py
+@@ -7,5 +7,3 @@
+ from .neims_pl import NeimsPL
+ from .precursor_pl import PrecursorPL
+ from .gnn_pl import GNNPL
+-from .mces_pl import MCESPL
+-from .spectrum_mol_clip_pl import SpectrumMolClipPL
+\ No newline at end of file
+--- a/src/fragnnet/utils/setup_utils.py
++++ b/src/fragnnet/utils/setup_utils.py
+@@ -6,9 +6,7 @@
+ from fragnnet.massformer.pl_model import MassFormerPL
+ from fragnnet.pl_model import (
+     GNNPL,
+-    MCESPL,
+     FraGNNetPL,
+     NeimsPL,
+     PrecursorPL,
+-    SpectrumMolClipPL,
+ )
+@@ -43,9 +41,9 @@
+     elif model_type == "gnn":
+         model_cls = GNNPL
+     elif model_type == "mces_pretraining":
+-        model_cls = MCESPL
++        raise ValueError(model_type)
+     elif model_type in ["clip", "spec_mol_clip_pretraining"]:
+-        model_cls = SpectrumMolClipPL
++        raise ValueError(model_type)
+     else:
+         raise ValueError(f"Unknown model type: {model_type}")
+     return model_cls

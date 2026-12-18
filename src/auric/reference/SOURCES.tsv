@@ -1,0 +1,33 @@
+source_id	name	citation_or_dataset
+coconut	COCONUT	https://doi.org/10.1093/nar/gkae1063
+dsstox	EPA Distributed Structure-Searchable Toxicity Database	https://doi.org/10.23645/epacomptox.5588566
+hmdb	Human Metabolome Database	https://doi.org/10.1093/nar/gkab1062
+moses	MOSES and ZINC Clean Leads	https://doi.org/10.3389/fphar.2020.565644
+msg4m	MassSpecGym filtered four-million-molecule set	https://arxiv.org/abs/2410.23326
+msg2p5m	MassSpecGym 1.5 pretraining set	https://arxiv.org/abs/2606.19624
+chembl	ChEMBL 37	https://chembl.gitbook.io/chembl-interface-documentation/downloads
+mine	Metabolic In silico Network Expansions	https://doi.org/10.1093/bioinformatics/btac331
+chebi	Chemical Entities of Biological Interest	https://doi.org/10.1093/nar/gkv1031
+csu	CSU-MS2-DB structure collection	https://doi.org/10.1021/acs.analchem.5c01594
+bloodexp	Blood Exposome Database	https://doi.org/10.1289/EHP4713
+chemfont	ChemFOnt	https://www.chemfont.ca/
+contaminantdb	ContaminantDB	https://contaminantdb.ca/
+drugbank	DrugBank	https://doi.org/10.1093/nar/gkx1037
+ecmdb	E. coli Metabolome Database	https://doi.org/10.1093/nar/gkv1060
+exposome	Exposome-Explorer	https://exposome-explorer.iarc.fr/credits
+foodb	FooDB	https://foodb.ca/
+kegg	Kyoto Encyclopedia of Genes and Genomes	https://doi.org/10.1093/nar/gkaa970
+knapsack	KNApSAcK	https://doi.org/10.1093/pcp/pcr165
+mcdb	Milk Composition Database	https://mcdb.ca/
+mimedb	Human Microbial Metabolome Database	https://mimedb.org/
+nanpdb	Northern African Natural Products Database	https://doi.org/10.1021/acs.jnatprod.7b00283
+pmhub	Plant Metabolite Hub	https://doi.org/10.1093/nar/gkad811
+pmn	Plant Metabolic Network	https://plantcyc.org/
+smpdb	Small Molecule Pathway Database	https://smpdb.ca/
+stoffident	STOFF-IDENT	https://doi.org/10.5281/zenodo.5871663
+t3db	Toxin and Toxin Target Database	https://t3db.ca/
+tcmsp	Traditional Chinese Medicine Systems Pharmacology Database	https://doi.org/10.1186/1758-2946-6-13
+ymdb	Yeast Metabolome Database	https://www.ymdb.ca/
+ecocyc	EcoCyc	https://ecocyc.org/
+npatlas	Natural Products Atlas	https://www.npatlas.org/
+phenol	Phenol-Explorer	https://doi.org/10.1093/database/bat070

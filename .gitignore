@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+inputs/
+work/
+release/
+config.toml
+*.ckpt
+*.pt
+*.pth
+*.safetensors
