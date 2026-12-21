@@ -2,6 +2,7 @@
 
 **AutonLab Reference Corpus of In Silico Mass Spectra with Constrained Structural Proximity**
 
+AURIC was introduced in [*One Bond Away*](https://arxiv.org/abs/2612.31335).
 The training split contains structures at MCES distance at least ten from every
 MassSpecGym 1.5 test graph. The test split contains the excluded analogs without
 spectra. See the [manifest](https://huggingface.co/datasets/kmusieli/AURIC/blob/main/manifest.json) for the counts and model details of

@@ -1,6 +1,22 @@
 # Citing AURIC
 
-If you use AURIC, please cite Karol Musielinski, Fanurs Chi-En Teh, and Artur Dubrawski, *One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall*.
+If you use AURIC, please cite the following preprint.
+
+Karol Musielinski, Fanurs Chi-En Teh, and Artur Dubrawski (2026).
+*One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall*.
+[arXiv:2612.31335](https://arxiv.org/abs/2612.31335).
+
+```bibtex
+@misc{musielinski2026onebondaway,
+  title         = {One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall},
+  author        = {Musielinski, Karol and Teh, Fanurs Chi-En and Dubrawski, Artur},
+  year          = {2026},
+  eprint        = {2612.31335},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.31335}
+}
+```
 
 ## Spectrum generators
 

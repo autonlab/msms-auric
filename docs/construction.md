@@ -36,8 +36,8 @@ curl -fL https://huggingface.co/datasets/Tingxie/CSU-MS2-DB/resolve/404ea72964e5
 
 The [MassSpecGym checksum](../src/auric/reference/inputs.sha256) must match.
 Other source differences trigger warnings where checksums are available.
-The paper used September 2026 API snapshots. The public ChEMBL and ChEBI
-releases and live MINE records may differ.
+The [paper](https://arxiv.org/abs/2612.31335) used September 2026 API snapshots.
+The public ChEMBL and ChEBI releases and live MINE records may differ.
 
 ## Selection and screening
 

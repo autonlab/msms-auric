@@ -4,8 +4,8 @@
 
 **Auton Lab Reference Corpus of In Silico Mass Spectra with Constrained Structural Proximity**
 
-Rebuild the Hugging Face dataset from *One Bond Away* using the original
-molecular sources. The release contains 16,794,327 training structures,
+Rebuild the Hugging Face dataset from [*One Bond Away*](https://arxiv.org/abs/2612.31335)
+using the original molecular sources. The release contains 16,794,327 training structures,
 536,670 held-out analogs and 254,511,216 simulated spectra.
 
 Both simulators were trained exclusively on the training split of MassSpecGym 1.5.
@@ -72,4 +72,15 @@ can affect counts. Compare runs by structure, simulator and energy.
 
 Run `uv run --locked --extra screen pytest` to test without model weights.
 
-[Citations](src/auric/reference/CITATIONS.md) | [Dataset terms](src/auric/reference/dataset-license.md)
+## Citation and licensing
+
+If you use AURIC, please cite [arXiv:2612.31335](https://arxiv.org/abs/2612.31335).
+See [Citations](src/auric/reference/CITATIONS.md) for BibTeX, simulator references,
+and source data citations.
+
+- **Code.** The original AURIC code is available under the [MIT License](LICENSE).
+- **Data.** AutonLab's original dataset contributions are available under
+  [CC BY-NC 4.0](src/auric/reference/dataset-license.md).
+- **Third-party materials** retain their own terms, including the
+  [FraGNNet license](patches/FraGNNet-LICENSE) and the
+  [source data notices](src/auric/reference/dataset-license.md).
